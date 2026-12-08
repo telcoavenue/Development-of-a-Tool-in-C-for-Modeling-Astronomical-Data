@@ -1,0 +1,6 @@
+  galaxyName   galaxyNumber   DataFile
+   galaxyName   galaxyNumber   DataFile
+  galaxyName   galaxyNumber   DataFile
+  galaxyName   galaxyNumber   DataFile
+  galaxyName   galaxyNumber   DataFile
+  galaxyName   galaxyNumber   DataFile
